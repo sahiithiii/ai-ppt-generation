@@ -53,7 +53,7 @@ cd ai-ppt-generator
 ```bash
 python -m venv venv
 source venv/bin/activate       # On Linux/Mac
-venv\Scripts\activate          # On Windows
+venv\Scripts\activate          # On  Windows
 ```
 
 3. Install dependencies:
@@ -64,7 +64,7 @@ pip install -r requirements.txt
 
 ## Configuration
 
-* Obtain a Groq API key from https://console.groq.com
+* Obtain a Groq API key.
 * Provide the API key within the application interface when running
 
 ## Usage
