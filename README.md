@@ -27,7 +27,7 @@ The AI Presentation Generator is a web-based application that automatically crea
 ai-ppt-generator/
 │
 ├── app.py                  # Streamlit entry point
-├── config.py               # Themes, constants, and configuration
+├── config.py                 
 ├── ai/
 │   └── generator.py        # AI-based outline generation
 ├── ppt/
